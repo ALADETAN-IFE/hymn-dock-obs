@@ -7,6 +7,8 @@ from html.parser import HTMLParser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+import utils.transport
+import utils.session
 HOST = "0.0.0.0"
 PORT = int(os.environ.get("PORT", "10000"))
 ROOT = Path(__file__).resolve().parent
